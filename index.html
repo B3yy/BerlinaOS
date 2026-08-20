@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B3yy — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">B3yy</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="assets/Resume_B3yy.pdf" download>Download CV</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Hi, I'm B3yy</h1>
+          <p class="lead">Software developer & systems thinker — I build clean, fast, and accessible web and desktop experiences. I enjoy Rust, TypeScript, and shipping delightful developer tools.</p>
+          <p>
+            <a class="btn btn-primary" href="#projects">See my work</a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </p>
+          <p class="meta">Location: Remote • Open to collaboration and contract work</p>
+        </div>
+        <div class="hero-avatar" aria-hidden="true">
+          <!-- simple SVG avatar placeholder -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" class="avatar-svg">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#5eead4"/>
+                <stop offset="1" stop-color="#60a5fa"/>
+              </linearGradient>
+            </defs>
+            <rect width="200" height="200" rx="20" fill="url(#g)" />
+            <g transform="translate(40,45)" fill="#fff">
+              <circle cx="60" cy="30" r="22"/>
+              <rect x="10" y="70" width="100" height="50" rx="8"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About me</h2>
+        <p>I am a software developer with experience building scalable web applications, desktop tools, and developer tooling. I care deeply about performance, accessibility, and developer experience. I enjoy turning complex problems into simple, well-documented solutions and shipping iteratively.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+          <div class="skill-block">
+            <h3>Technical</h3>
+            <ul>
+              <li>Languages: JavaScript, TypeScript, Rust, Go</li>
+              <li>Frameworks & tooling: React, Node.js, Tailwind CSS, Vite</li>
+              <li>Systems: Docker, CI/CD, GitHub Actions</li>
+              <li>Datastores: PostgreSQL, SQLite</li>
+              <li>Testing: Jest, Playwright</li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3>Soft skills</h3>
+            <ul>
+              <li>Problem solving & debugging</li>
+              <li>Communicating technical tradeoffs</li>
+              <li>Mentoring and code review</li>
+              <li>Product-focused delivery</li>
+              <li>Writing clear documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Project: BerlinaOS</h3>
+            <p>A lightweight OS project focused on developer tools and low-level systems. I architected the componentization and contributed to the tooling and documentation.</p>
+            <p class="muted">Technologies: Rust, C, Build scripts</p>
+            <p><a href="https://github.com/B3yy/BerlinaOS" target="_blank" rel="noopener">View repository</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project: Dev Tools Suite</h3>
+            <p>A suite of developer utilities including a fast local server, CLI helpers, and a desktop dashboard. Built for productivity and extensibility.</p>
+            <p class="muted">Technologies: TypeScript, Electron, Node.js</p>
+            <p><a href="#">View project</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project: WebApp Boilerplate</h3>
+            <p>Starter template for modern web apps with authentication, testing, and CI configured out-of-the-box. Designed for fast iteration and secure defaults.</p>
+            <p class="muted">Technologies: React, TypeScript, Vite, Tailwind</p>
+            <p><a href="#">View project</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Work Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Software Engineer — Independent / Contract</h3>
+            <p class="muted">2022 — Present</p>
+            <p>Contracting on developer tools, CLI utilities, and web apps. Responsibilities include design, implementation, testing, and deployment. Work emphasizes performance and DX.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Open Source Maintainer</h3>
+            <p class="muted">2019 — Present</p>
+            <p>Maintainer and contributor on multiple open source projects, focused on improving documentation, CI, and community onboarding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="education-list">
+          <div class="education-item">
+            <h3>B.Sc. in Computer Science</h3>
+            <p class="muted">University — Year</p>
+            <p>Relevant coursework: Operating Systems, Networks, Databases, Software Engineering.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2>Certifications</h2>
+        <ul>
+          <li>Certified Kubernetes Application Developer (CKAD) — ACloudGuru (example)</li>
+          <li>Web Accessibility Specialist — (example)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you'd like to work together or say hi, email me at <a href="mailto:b3yy@example.com">b3yy@example.com</a> or connect on <a href="https://github.com/B3yy" target="_blank" rel="noopener">GitHub</a> or <a href="https://linkedin.com/in/b3yy" target="_blank" rel="noopener">LinkedIn</a>.</p>
+
+        <form id="contact-form" class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can I help?" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+
+        <div class="social">
+          <a href="https://github.com/B3yy" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://linkedin.com/in/b3yy" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:b3yy@example.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> B3yy — Built with care. • <a href="assets/Resume_B3yy.pdf" download>Download CV</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
